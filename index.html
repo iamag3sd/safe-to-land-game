@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safe to Land</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-C2mK7lyI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-_HksPb3G.css">
+</head>
+<body>
+<canvas id="view"></canvas>
+<figure id="old" hidden><img alt="Plover's picture"><figcaption>SITE A</figcaption></figure>
+<canvas id="glass"></canvas>
+<div id="hud">
+  <div id="side">
+    <div id="sketch" class="form" hidden><b></b><span><i class="box" id="penwater"></i>Water</span><span><i class="box on" id="penground"></i>Flat ground</span></div>
+    <p id="goal"><b></b><span></span><em></em><small></small></p>
+    <p id="note" class="form" role="status"><i class="box"></i><span></span><small></small></p>
+  </div>
+  <p id="who">Wren. Survey rover, Mars.</p>
+  <div id="right"><p id="clock">Dark in <b id="left"></b></p><p id="tank" hidden>Tank <b></b></p></div>
+  <div id="low"><p id="cells" aria-label="Your cells"><i></i><i></i><i></i><i></i><i></i><span>your warmth</span></p><p id="flask" hidden><i></i><b></b><span>on your back</span></p><p id="boiler" hidden><b></b><span>in the Kettle</span></p></div>
+  <div id="shots" hidden><img alt=""><span></span></div>
+  <p id="title">Safe to Land</p>
+  <div id="foot">
+    <p id="warn" hidden><span>Nora has had nothing from you tonight. Hold</span><kbd>R</kbd><span>again to sleep anyway</span></p>
+    <div id="prompt" hidden><p><kbd></kbd><span></span></p><div id="bar"><i></i></div></div>
+    <div><p id="say" aria-live="polite" hidden><b>Nora, recording from Earth</b><span></span></p></div>
+  </div>
+</div>
+<section id="tray" hidden>
+  <div id="head"><h2 id="ask">Pick up to two pictures to send to Nora</h2><p id="gauge"></p></div>
+  <div id="pics"></div>
+  <div id="row"><div class="form"><b>Site A</b><span><i class="box" id="water"></i>Water</span><span><i class="box on"></i>Flat ground</span></div><div class="form" id="shelfform" hidden><b>The Shelf</b><span><i class="box" id="shelfwater"></i>Water</span><span><i class="box" id="shelfground"></i>Flat ground</span></div><div><button type="button" id="send">Send</button></div></div>
+</section>
+<section id="menu">
+  <h1>Safe to Land</h1>
+  <button type="button" id="go" hidden>Go on</button>
+  <div id="days"><button type="button" id="day1">Day 1<small>Water</small></button><button type="button" id="day2">Day 2<small>Plover's picture</small></button><button type="button" id="day3">Day 3<small>The Shelf</small></button></div>
+  <dl>
+    <dt>W A S D</dt><dd>Drive</dd><dt>Mouse</dt><dd>Look. Scroll moves the camera in and out</dd>
+    <dt>Q</dt><dd>Signal. Shows where to go and where the base is. Hold it to reach farther</dd><dt>Right mouse, or C</dt><dd>Hold to look through your camera. Click to take a picture, scroll to zoom</dd>
+    <dt>F</dt><dd>Hold to use what is in front of you</dd>
+    <dt>Shift</dt><dd>Hold to lock the wheels and slide</dd><dt>Space</dt><dd>Hold to squat, let go to leap</dd>
+    <dt>H</dt><dd>Hear the last line again</dd><dt>R</dt><dd>Hold to skip ahead to dark, or to morning</dd>
+  </dl>
+  <label>Volume <input id="vol" type="range" min="0" max="1" step="0.05" value="0.8"></label>
+</section>
+<section id="end" hidden>
+  <h2>That is as far as it is built.</h2>
+  <p>Three days of seven. What Nora says each morning, where the Kettle goes and who comes with you at night all follow from what you did.</p>
+  <p>Before you play again, please answer these:</p>
+  <ol>
+    <li>What did you show Nora of the Shelf, and what did you leave out?</li>
+    <li>How did you find out where Plover stood?</li>
+    <li>How many sleepers did you wake?</li>
+    <li>Which moment do you remember best?</li>
+  </ol>
+  <button type="button" id="again">Back to the menu</button>
+</section>
+</body>
+</html>
